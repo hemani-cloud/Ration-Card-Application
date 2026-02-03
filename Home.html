@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #E8EDF2;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.nav-container {
+    
+    margin: auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.logo a{
+    text-decoration: none;
+}
+.logo-icon {
+    font-size: 2rem;
+    color: #373C7D;
+}
+
+.logo-text {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #373C7D;
+}
+
+/* Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #373C7D;
+}
+
+/* Login Button */
+.login-btn {
+    background: #373C7D;
+    color: #fff !important;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.login-btn:hover {
+    background: #2d3166;
+}
+
+/* Hamburger */
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: #373C7D;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 64px;
+        right: 0;
+        background: #ffffff;
+        flex-direction: column;
+        width: 220px;
+        padding: 20px;
+        gap: 18px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 85vh;
+    background: url("Images/Depth\ 6\,\ Frame\ 8.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    margin: 20px;
+    overflow: hidden;
+}
+
+/* Dark overlay */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+}
+
+/* Content */
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 5rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 32px;
+    opacity: 0.95;
+}
+
+/* Buttons */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 14px 28px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* Primary Button */
+.btn.primary {
+    background: #373C7D;
+    color: #fff;
+}
+
+.btn.primary:hover {
+    background: #2d3166;
+}
+
+/* Secondary Button */
+.btn.secondary {
+    background: #ffffff;
+    color: #000;
+}
+
+.btn.secondary:hover {
+    background: #f1f1f1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero {
+        height: 75vh;
+        margin: 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+}
+.info-section {
+    background: #E8EDF2;
+    padding: 80px 20px;
+
+}
+
+.info-container {
+
+    margin: auto;
+}
+
+.info-container h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 18px;
+}
+
+.contact-title {
+    margin-top: 48px;
+}
+
+.info-container p {
+    font-size: 2rem;
+    line-height: 1.8;
+    color: #1f2937;
+}
+
+/* Button */
+.apply-btn-wrapper {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.apply-btn {
+    display: inline-block;
+    background: #373C7D;
+    color: #fff;
+    padding: 14px 30px;
+    font-size: 1.8rem;
+    font-weight: 500;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.apply-btn:hover {
+    background: #2d3166;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .info-container h2 {
+        font-size: 24px;
+    }
+
+    .info-container p {
+        font-size: 15px;
+    }
+}
+.footer {
+    background: #373C7D;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto 24px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-copy {
+    font-size: 1.8rem;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-links {
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <span class="logo-icon">▮</span>
+            <a href="Home.html"><span class="logo-text">G-E-Portal</span></a>
+        </div>
+
+        <!-- Menu -->
+        <nav class="nav-links" id="navLinks">
+            <a href="Home.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Login.html" class="login-btn">Login</a>
+        </nav>
+
+        <!-- Hamburger -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    </div>
+</header>
+<section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <h1>Ration Card Services Portal</h1>
+        <p>Apply, track, and manage your ration card online.</p>
+
+        <div class="hero-buttons">
+            <a href="Register.html" class="btn primary">Apply for New Ration Card</a>
+            <a href="Track Application.html" class="btn secondary">Check Application Status</a>
+        </div>
+    </div>
+</section>
+<section class="info-section">
+    <div class="info-container">
+
+        <h2>Eligibility and Required Documents</h2>
+        <p>
+            To be eligible for a ration card, applicants must be residents of the state and not possess any existing ration card.
+            Required documents typically include proof of residence (e.g., Aadhaar card, voter ID), proof of identity
+            (e.g., PAN card, passport), and a recent passport-sized photograph.
+            Specific requirements may vary, so please refer to the detailed guidelines for your region.
+        </p>
+
+        <h2 class="contact-title">Contact Us</h2>
+        <p>
+            For any queries or assistance, please contact our helpline at
+            <strong>1800-123-4567</strong> or email us at
+            <strong>support@rationcard.gov.in</strong>.
+        </p>
+
+        <div class="apply-btn-wrapper">
+            <a href="Register.html" class="apply-btn">Apply for New Ration Card</a>
+        </div>
+
+    </div>
+</section>
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <p class="footer-copy">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+<script>
+  const navbar = document.getElementById("navbar");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 50) {
+      navbar.classList.add("scrolled");
+    } else {
+      navbar.classList.remove("scrolled");
+    }
+  });
+</script>
+
+</body>
+</html>

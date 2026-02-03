@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #E8EDF2;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.nav-container {
+    
+    margin: auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.logo a{
+    text-decoration: none;
+}
+.logo-icon {
+    font-size: 2rem;
+    color: #373C7D;
+}
+
+.logo-text {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #373C7D;
+}
+
+/* Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #373C7D;
+}
+
+/* Login Button */
+.login-btn {
+    background: #373C7D;
+    color: #fff !important;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.login-btn:hover {
+    background: #2d3166;
+}
+
+/* Hamburger */
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: #373C7D;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 64px;
+        right: 0;
+        background: #ffffff;
+        flex-direction: column;
+        width: 220px;
+        padding: 20px;
+        gap: 18px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+/* Page Center */
+.login-page {
+    height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card */
+.login-card {
+  
+  width: 1000px;
+  padding: 35px;
+  border-radius: 12px;
+  
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-bottom: 5px;
+  font-size: 3rem;
+    margin-bottom: 25px;
+  color: #1d3557;
+}
+
+/* Form */
+.form-group {
+  text-align: left;
+
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+   font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 20px;
+  border: 1px solid #ccc;
+    font-size: 1.5rem;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #1d3557;
+}
+
+/* Options */
+.form-options {
+  display: flex;
+  justify-content: space-between;
+    font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.form-options a {
+  text-decoration: none;
+    font-size: 1.5rem;
+  color: #1d3557;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #1d3557;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+   font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background: #16324a;
+}
+
+/* Register */
+.register-text {
+  margin-top: 20px;
+    font-size: 1.5rem;
+}
+
+.register-text a {
+  color: #1d3557;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+
+.footer {
+    background: #373C7D;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto 24px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-copy {
+    font-size: 1.8rem;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-links {
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <span class="logo-icon">▮</span>
+            <a href="Home.html"><span class="logo-text">G-E-Portal</span></a>
+        </div>
+
+        <!-- Menu -->
+        <nav class="nav-links" id="navLinks">
+            <a href="Home.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Login.html" class="login-btn">Login</a>
+        </nav>
+
+        <!-- Hamburger -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    </div>
+</header>
+
+<div class="login-page">
+  <div class="login-card">
+    <h2>Citizen Login</h2>
+
+
+    <form>
+      <div class="form-group">
+        <label>Mobile Number / User ID</label>
+        <input type="text" placeholder="Enter your Mobile Number or User ID" required>
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" placeholder="Enter Password" required>
+      </div>
+
+      <div class="form-options">
+        <label>
+          
+        </label>
+        <a href="#">Forgot Password?</a>
+      </div>
+
+    </form>
+    <a href="Dashboard.html"><button type="submit" class="login-btn">Login</button></a>
+    <p class="register-text">
+      New user? <a href="Register.html">Register here</a>
+    </p>
+  </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <p class="footer-copy">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>

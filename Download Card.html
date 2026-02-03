@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #E8EDF2;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.nav-container {
+    
+    margin: auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.logo a{
+    text-decoration: none;
+}
+.logo-icon {
+    font-size: 2rem;
+    color: #373C7D;
+}
+
+.logo-text {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #373C7D;
+}
+
+/* Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #373C7D;
+}
+
+/* Login Button */
+.login-btn {
+    background: #373C7D;
+    color: #fff !important;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.login-btn:hover {
+    background: #2d3166;
+}
+
+/* Hamburger */
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: #373C7D;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 64px;
+        right: 0;
+        background: #ffffff;
+        flex-direction: column;
+        width: 220px;
+        padding: 20px;
+        gap: 18px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+
+
+.container{
+  max-width:1500px;
+  margin:50px auto;
+  padding:0 20px;
+}
+
+h2{
+  font-size:2rem;
+  font-weight:600;
+  margin-bottom:25px;
+}
+
+.card-box{
+  display:flex;
+  align-items:flex-start;
+  gap:30px;
+}
+
+.card-preview{
+  background:#fdecc8;
+  padding:16px;
+  border-radius:6px;
+}
+
+.card-preview img{
+  width:360px;
+  display:block;
+}
+
+.details{
+  background:#f9fbfd;
+  padding:16px 20px;
+  border-radius:6px;
+  box-shadow:0 2px 4px rgba(0,0,0,0.08);
+  font-size:1.5rem;
+}
+
+.details p{
+  margin:6px 0;
+  color:#374151;
+}
+
+.details strong{
+  font-weight:600;
+}
+
+.status{
+  display:inline-block;
+  margin-top:8px;
+  background:#e5e7eb;
+  padding:4px 10px;
+  border-radius:6px;
+  font-size:1.5rem;
+}
+
+.button-group{
+  margin-top:30px;
+  display:flex;
+  gap:12px;
+  justify-content:center;
+}
+
+.btn-primary{
+  background:#373c7d;
+  color:#fff;
+  border:none;
+  padding:8px 20px;
+  font-size:1.5rem;
+  border-radius:6px;
+  cursor:pointer;
+  box-shadow:0 2px 4px rgba(0,0,0,0.2);
+}
+
+.btn-secondary{
+  background:#e5e7eb;
+  color:#111827;
+  border:none;
+  padding:8px 20px;
+  font-size:1.5rem;
+  border-radius:6px;
+  cursor:pointer;
+  box-shadow:0 1px 2px rgba(0,0,0,0.2);
+}
+
+.footer {
+    background: #373C7D;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto 24px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-copy {
+    font-size: 1.8rem;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-links {
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <span class="logo-icon">▮</span>
+            <a href="Home.html"><span class="logo-text">G-E-Portal</span></a>
+        </div>
+
+        <!-- Menu -->
+        <nav class="nav-links" id="navLinks">
+            <a href="Home.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Login.html" class="login-btn">Login</a>
+        </nav>
+
+        <!-- Hamburger -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    </div>
+</header>
+
+<div class="container">
+
+  <h2>Download Ration Card</h2>
+
+  <div class="card-box">
+
+    <!-- Card Preview -->
+    <div class="card-preview">
+      <img src="Images/861ab1461e6fe755d4b6ef342bdf5c23c595f8b5.png" alt="Ration Card">
+    </div>
+
+    <!-- Application Details -->
+    <div class="details">
+      <p><strong>Application Status</strong></p>
+      <p><strong>Application Number:</strong> RC2024001234</p>
+      <p><strong>Applicant Name:</strong> Priya Sharma</p>
+      <p><strong>Application Date:</strong> 20-07-2024</p>
+
+      <div class="status">
+        <strong>Current Status:</strong> Approved
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Buttons -->
+  <div class="button-group">
+    <button class="btn-primary" onclick="showDownloadMessage()">
+  Download PDF
+</button>
+
+    <button class="btn-secondary" onclick="window.print()">Print</button>
+  </div>
+  <p id="downloadMsg" style="
+  display:none;
+  margin-top:12px;
+  text-align:center;
+  font-size:3rem;
+  color:#2d3166;
+  font-weight:500;
+">
+  ✔ Download completed successfully
+</p>
+
+</div>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <p class="footer-copy">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+<script>
+function showDownloadMessage(){
+  document.getElementById("downloadMsg").style.display = "block";
+
+  // Optional: auto-hide after 3 seconds
+  setTimeout(() => {
+    document.getElementById("downloadMsg").style.display = "none";
+  }, 3000);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #E8EDF2;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.nav-container {
+    
+    margin: auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.logo a{
+    text-decoration: none;
+}
+.logo-icon {
+    font-size: 2rem;
+    color: #373C7D;
+}
+
+.logo-text {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #373C7D;
+}
+
+/* Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #373C7D;
+}
+
+/* Login Button */
+.login-btn {
+    background: #373C7D;
+    color: #fff !important;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.login-btn:hover {
+    background: #2d3166;
+}
+
+/* Hamburger */
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: #373C7D;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 64px;
+        right: 0;
+        background: #ffffff;
+        flex-direction: column;
+        width: 220px;
+        padding: 20px;
+        gap: 18px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+
+
+.wrapper{
+  max-width:1200px;
+  margin:60px auto;
+  text-align:center;
+  padding:0 20px;
+}
+
+.wrapper img{
+  max-width:300px;
+  margin-bottom:20px;
+}
+
+h2{
+  font-size:2rem;
+  font-weight:600;
+  margin-bottom:10px;
+}
+
+p{
+  font-size:1.5rem;
+  color:#6b7280;
+  line-height:1.6;
+  margin-bottom:25px;
+}
+
+.form-group{
+  text-align:left;
+  margin-bottom:25px;
+}
+
+label{
+  font-size:1.5rem;
+  font-weight:500;
+  display:block;
+  margin-bottom:6px;
+}
+
+input{
+  width:100%;
+  padding:10px 12px;
+  font-size:1.5rem;
+  border-radius:6px;
+  border:1px solid #d1d5db;
+  outline:none;
+}
+
+input:focus{
+  border-color:#373c7d;
+}
+
+.btn-group{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+}
+
+.btn-primary{
+  background:#373c7d;
+  color:#fff;
+  border:none;
+  padding:8px 18px;
+  font-size:1.5rem;
+  border-radius:6px;
+  cursor:pointer;
+  box-shadow:0 2px 4px rgba(0,0,0,0.2);
+}
+
+.btn-secondary{
+  background:#e5e7eb;
+  color:#111827;
+  border:none;
+  padding:8px 18px;
+  font-size:1.5rem;
+  border-radius:6px;
+  cursor:pointer;
+  box-shadow:0 1px 2px rgba(0,0,0,0.2);
+}
+
+.footer {
+    background: #373C7D;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto 24px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-copy {
+    font-size: 1.8rem;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-links {
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <span class="logo-icon">▮</span>
+            <a href="Home.html"><span class="logo-text">G-E-Portal</span></a>
+        </div>
+
+        <!-- Menu -->
+        <nav class="nav-links" id="navLinks">
+            <a href="Home.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Login.html" class="login-btn">Login</a>
+        </nav>
+
+        <!-- Hamburger -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    </div>
+</header>
+<div class="wrapper">
+
+  <!-- Illustration -->
+  <img src="Images/cd71437df16a10748c22525b2a9c19905699a2f0.png" alt="Tracking Application">
+
+  <h2>Tracking Applications</h2>
+  <p>
+    Your application for a new ration card has been successfully submitted.
+    Please keep the following application number for tracking purposes.
+  </p>
+
+  <div class="form-group">
+    <label>Application Number</label>
+    <input type="text" placeholder="Enter your application number">
+  </div>
+
+  <div class="btn-group">
+    <a href="Track Application.html"><button class="btn-primary">Track Application Status</button></a>
+    <button class="btn-secondary" onclick="location.href='Dashboard.html'">
+      Go to Dashboard
+    </button>
+  </div>
+
+</div>
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <p class="footer-copy">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>

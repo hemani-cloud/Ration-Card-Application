@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>G-E Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #E8EDF2;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.nav-container {
+    
+    margin: auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.logo a{
+    text-decoration: none;
+}
+.logo-icon {
+    font-size: 2rem;
+    color: #373C7D;
+}
+
+.logo-text {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #373C7D;
+}
+
+/* Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #111;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #373C7D;
+}
+
+/* Login Button */
+.login-btn {
+    background: #373C7D;
+    color: #fff !important;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.login-btn:hover {
+    background: #2d3166;
+}
+
+/* Hamburger */
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: #373C7D;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 64px;
+        right: 0;
+        background: #ffffff;
+        flex-direction: column;
+        width: 220px;
+        padding: 20px;
+        gap: 18px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+.review {
+  max-width: 1200px;
+  margin: 40px auto;
+}
+.review h3{
+    font-size: 3rem;
+}
+.review-section {
+  margin-bottom: 20px;
+}
+
+.review-section h4 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.review-box {
+  background: #f3f6fb;
+  border: 1px solid #d6dbe3;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.review-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.review-row div {
+  flex: 1;
+}
+
+.review-row span {
+  font-size: 1.5rem;
+  color: #6b7280;
+}
+
+.review-row p {
+  font-size: 1.5rem;
+  margin: 2px 0 0;
+}
+
+.review-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.5rem;
+}
+
+.review-table th,
+.review-table td {
+  padding: 8px;
+  border-bottom: 1px solid #d6dbe3;
+  text-align: left;
+}
+
+.confirm {
+  margin: 20px 0;
+ font-size: 1.5rem;
+}
+
+.submit-btn {
+  background: #3b3f7f;
+  color: #fff;
+  border: none;
+  padding: 10px 26px;
+  border-radius: 6px;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+
+
+.footer {
+    background: #373C7D;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto 24px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-copy {
+    font-size: 1.8rem;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-links {
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <span class="logo-icon">▮</span>
+            <a href="Home.html"><span class="logo-text">G-E-Portal</span></a>
+        </div>
+
+        <!-- Menu -->
+        <nav class="nav-links" id="navLinks">
+            <a href="Home.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Login.html" class="login-btn">Login</a>
+        </nav>
+
+        <!-- Hamburger -->
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    </div>
+</header>
+<section class="step-form review">
+
+  <h3>Review & Submit</h3>
+
+  <!-- Applicant Details -->
+  <div class="review-section">
+    <h4>Applicant Details</h4>
+    <div class="review-box">
+      <div class="review-row">
+        <div>
+          <span>Full Name</span>
+          <p id="r-name">-</p>
+        </div>
+        <div>
+          <span>Date of Birth</span>
+          <p id="r-dob">-</p>
+        </div>
+      </div>
+
+      <div class="review-row">
+        <div>
+          <span>Gender</span>
+          <p id="r-gender">-</p>
+        </div>
+        <div>
+          <span>Marital Status</span>
+          <p id="r-marital">-</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Family Details -->
+  <div class="review-section">
+    <h4>Family Details</h4>
+    <div class="review-box">
+      <table class="review-table">
+        <thead>
+          <tr>
+            <th>Relationship</th>
+            <th>Age</th>
+            <th>Aadhaar</th>
+          </tr>
+        </thead>
+        <tbody id="r-family">
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Address Details -->
+  <div class="review-section">
+    <h4>Address Details</h4>
+    <div class="review-box">
+      <p id="r-address">-</p>
+    </div>
+  </div>
+
+  <!-- Contact Details -->
+  <div class="review-section">
+    <h4>Contact Details</h4>
+    <div class="review-box">
+      <div class="review-row">
+        <div>
+          <span>Mobile</span>
+          <p id="r-mobile">-</p>
+        </div>
+        <div>
+          <span>Email</span>
+          <p id="r-email">-</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmation -->
+  <div class="confirm">
+    <input type="checkbox" id="confirm">
+    <label for="confirm">
+      I confirm that all the information provided is accurate.
+    </label>
+  </div>
+
+  <a href="Acknowledgement.html"><button class="submit-btn" onclick="submitApplication()">Submit Application</button></a>
+
+</section>
+
+
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+    </div>
+
+    <p class="footer-copy">
+        © 2024 Ration Card Services. All rights reserved.
+    </p>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+<script>
+window.onload = function () {
+
+  const applicant = JSON.parse(localStorage.getItem("applicantDetails"));
+  const address = JSON.parse(localStorage.getItem("addressDetails"));
+  const contact = JSON.parse(localStorage.getItem("contactDetails"));
+  const family = JSON.parse(localStorage.getItem("familyDetails")) || [];
+
+  if (applicant) {
+    document.getElementById("r-name").innerText = applicant.name;
+    document.getElementById("r-dob").innerText = applicant.dob;
+    document.getElementById("r-gender").innerText = applicant.gender;
+    document.getElementById("r-marital").innerText = applicant.marital;
+  }
+
+  if (address) {
+    document.getElementById("r-address").innerText =
+      `${address.address}, ${address.village}, ${address.taluk}, ${address.district} - ${address.pincode}`;
+  }
+
+  if (contact) {
+    document.getElementById("r-mobile").innerText = contact.mobile;
+    document.getElementById("r-email").innerText = contact.email;
+  }
+
+  const table = document.getElementById("r-family");
+  family.forEach(m => {
+    table.innerHTML += `
+      <tr>
+        <td>${m.relationship}</td>
+        <td>${m.age}</td>
+        <td>XXXX-XXXX-${m.aadhaar.slice(-4)}</td>
+      </tr>
+    `;
+  });
+};
+
+function submitApplication() {
+  if (!document.getElementById("confirm").checked) {
+    alert("Please confirm before submitting");
+    return;
+  }
+
+  alert("Application Submitted Successfully ✅");
+  localStorage.clear(); // optional
+}
+</script>
+
+</body>
+</html>
